@@ -11,6 +11,7 @@ credits: true
 {% include feature/jumbotron.html objectid="coll009" %}
 
 {% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
+{% include feature/button.html text="see my other work" link="https://alexa-peters.com" color="success" %}
 
 ## About the Collection
 
